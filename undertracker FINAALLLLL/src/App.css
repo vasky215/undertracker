@@ -1,0 +1,101 @@
+:root {
+  --ut-bg-dark: #1A1A1D;
+  --ut-card-bg: #3B1C32;
+  --ut-purple-dark: #6A1E55;
+  --ut-magenta-accent: #A64D79;
+  --ut-text-light: #F5F5F5;
+}
+
+body {
+  background-color: var(--ut-bg-dark);
+  color: var(--ut-text-light);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: #262627;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--ut-text-light) !important;
+}
+
+.navbar-brand .bi {
+  color: var(--ut-magenta-accent);
+}
+
+.card {
+  background-color: var(--ut-card-bg);
+  border: 1px solid rgba(166, 77, 121, 0.2);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+  background-color: var(--ut-purple-dark);
+  color: var(--ut-text-light);
+  border-radius: 1rem 1rem 0 0 !important;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select {
+  background-color: var(--ut-bg-dark);
+  border: 1px solid rgba(245, 245, 245, 0.2);
+  color: var(--ut-text-light);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--ut-bg-dark);
+  border-color: var(--ut-magenta-accent);
+  color: var(--ut-text-light);
+  box-shadow: 0 0 0 0.25rem rgba(166, 77, 121, 0.25);
+}
+
+.form-control::placeholder {
+  color: rgba(245, 245, 245, 0.4);
+}
+
+.form-label {
+  color: rgba(245, 245, 245, 0.8);
+  font-weight: 500;
+}
+
+.btn-ut-primary {
+  background-color: var(--ut-magenta-accent);
+  border-color: var(--ut-magenta-accent);
+  color: var(--ut-text-light);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-ut-primary:hover {
+  background-color: #8c3b63;
+  border-color: #8c3b63;
+  color: var(--ut-text-light);
+  transform: translateY(-1px);
+}
+
+.table-ut {
+  color: var(--ut-text-light) !important;
+  background-color: var(--ut-card-bg);
+}
+
+.table-ut thead {
+  background-color: var(--ut-purple-dark) !important;
+}
+
+.table-ut th,
+.table-ut td {
+  background-color: var(--ut-card-bg) !important;
+  color: var(--ut-text-light) !important;
+  border-bottom: 1px solid rgba(245, 245, 245, 0.1) !important;
+}
+
+.table-hover tbody tr:hover td {
+  background-color: rgba(106, 30, 85, 0.3) !important;
+}
